@@ -2,16 +2,28 @@
 
 {% block content %}
 
-<h2>{{ ticket.title }}</h2>
+<div class="card p-4">
 
-<p>Description: {{ ticket.description }}</p>
-<p>Priority: {{ ticket.priority }}</p>
-<p>Category: {{ ticket.category.name }}</p>
-<p>Reporter: {{ ticket.reporter.username }}</p>
-<p>Created: {{ ticket.created_at|date:"d M Y" }}</p>
+    <h2>{{ ticket.title }}</h2>
 
-<a href="{% url 'ticket_list' %}" class="btn btn-secondary">
-    Back to List
-</a>
+    <p>Description: {{ ticket.description }}</p>
+    <p>Priority: {{ ticket.priority }}</p>
+    <p>Category: {{ ticket.category.name }}</p>
+    <p>Reporter: {{ ticket.reporter.username }}</p>
+    <p>Created: {{ ticket.created_at|date:"d M Y" }}</p>
+
+    {% if user == ticket.reporter %}
+
+        <a href="{% url 'ticket_update' ticket.pk %}" class="btn btn-warning">
+            Edit
+        </a>
+
+    {% endif %}
+
+    <a href="{% url 'ticket_list' %}" class="btn btn-secondary">
+        Back to List
+    </a>
+
+</div>
 
 {% endblock %}
