@@ -1,0 +1,27 @@
+Project: CampusFix - Django Helpdesk System
+AI Tool Used: ChatGPT
+
+Prompt 1:
+Guide me step by step to create CampusFix using Python,
+Django, Bootstrap 5 and a virtual environment.
+
+Prompt 2:
+Create Category and Ticket models, register them in the
+admin panel and explain Django ORM queries.
+
+Prompt 3:
+Create ticket list and detail pages using generic
+class-based views and Django templates.
+
+Prompt 4:
+Create a TicketForm with title validation, login,
+logout, ticket creation and ticket editing permissions.
+
+Prompt 5:
+Help me resolve errors during project development
+and explain the expected outputs.
+
+Prompt 6:
+Guide me to create Git commits, requirements.txt,
+upload the project to GitHub and prepare the final
+ZIP file without the virtual environment.
